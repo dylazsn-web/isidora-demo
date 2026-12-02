@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0e2a20">
+  <title>Pedir · Café Isidora</title>
+  <meta name="description" content="Demo de diseño de HAIWING para Café Isidora: pedir desde la mesa con QR.">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/pedido-pVcbzhCi.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/estilos-CsaTImgI.js">
+  <link rel="stylesheet" crossorigin href="./assets/estilos-BB-8Ufi7.css">
+  <link rel="stylesheet" crossorigin href="./assets/pedido-B_NDCejl.css">
+</head>
+<body class="pedido">
+
+<div class="p-app" data-app>
+
+  <!-- ───────── Cabecera: marca, mesa y modo ───────── -->
+  <header class="p-cab">
+    <div class="p-cab__fila">
+      <div>
+        <p class="p-cab__lema">Sabores con historia</p>
+        <h1 class="p-cab__marca">Café <em>Isidora</em></h1>
+      </div>
+      <p class="p-cab__mesa" data-pildora aria-live="polite">Mesa 7</p>
+    </div>
+    <p class="p-cab__bajada" data-bajada>Pide desde tu mesa: llega directo a la barra.</p>
+
+    <div class="p-modo" role="group" aria-label="Dónde lo quieres">
+      <i class="p-modo__ficha" aria-hidden="true"></i>
+      <button type="button" data-modo="mesa" aria-pressed="true">En la mesa</button>
+      <button type="button" data-modo="llevar" aria-pressed="false">Para llevar</button>
+    </div>
+
+    <div class="p-llevar" data-llevar inert>
+      <div class="p-llevar__dentro">
+        <label class="p-campo">
+          <span>¿A nombre de quién?</span>
+          <input type="text" data-nombre placeholder="Tu nombre" maxlength="24" autocomplete="off" autocapitalize="words" enterkeyhint="done">
+        </label>
+        <div class="p-campo">
+          <span id="p-retiro">¿Cuándo lo retiras?</span>
+          <div class="p-tiempos" role="group" aria-labelledby="p-retiro">
+            <button type="button" data-min="10" aria-pressed="false">En 10 min</button>
+            <button type="button" data-min="15" aria-pressed="true">En 15 min</button>
+            <button type="button" data-min="20" aria-pressed="false">En 20 min</button>
+          </div>
+        </div>
+        <p class="p-llevar__nota">Retiro a las <b data-hora>15:40</b> · pagas en caja</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ───────── Lo más pedido (lo arma src/pedido.js) ───────── -->
+  <section class="p-top" aria-labelledby="p-top-t">
+    <div class="p-top__cab">
+      <h2 id="p-top-t">Lo más <em>pedido</em></h2>
+      <p>Hoy en Isidora</p>
+    </div>
+    <div class="p-top__riel" data-top></div>
+  </section>
+
+  <!-- ───────── Categorías pegadas ───────── -->
+  <nav class="p-chips" aria-label="Categorías de la carta">
+    <div class="p-chips__riel" data-riel></div>
+  </nav>
+
+  <!-- ───────── La carta (la arma src/pedido.js) ───────── -->
+  <main class="p-carta" data-carta></main>
+
+  <footer class="p-pie">
+    <span class="p-pie__rombo" aria-hidden="true"></span>
+    <p>Demostración visual: no envía nada.</p>
+    <a href="./index.html">← Ver la página del café</a>
+  </footer>
+</div>
+
+<!-- ───────── Barra del pedido ───────── -->
+<div class="p-barra" data-barra>
+  <button type="button" data-abrir aria-haspopup="dialog">
+    <span class="p-barra__fotos" data-barra-fotos aria-hidden="true"></span>
+    <span class="p-barra__txt"><strong>Ver pedido</strong><span data-cuenta>0 productos</span></span>
+    <b class="p-barra__n" data-n hidden>0</b>
+    <span class="p-barra__total" data-total>$0</span>
+  </button>
+</div>
+
+<!-- ───────── Hoja del pedido ───────── -->
+<div class="p-velo" data-velo></div>
+<section class="p-hoja" data-hoja role="dialog" aria-modal="true" aria-labelledby="p-hoja-t" inert>
+  <i class="p-hoja__asa" aria-hidden="true"></i>
+  <header class="p-hoja__cab">
+    <div>
+      <h2 id="p-hoja-t">Tu <em>pedido</em></h2>
+      <p data-hoja-sub>Mesa 7 · va directo a la barra</p>
+    </div>
+    <button type="button" class="p-hoja__x" data-cerrar aria-label="Cerrar el pedido">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </header>
+  <div class="p-hoja__cuerpo">
+    <ul class="p-lineas" data-lineas></ul>
+    <label class="p-nota">
+      <span>Nota para la barra</span>
+      <textarea data-nota rows="2" maxlength="120" placeholder="Sin azúcar, por favor"></textarea>
+    </label>
+  </div>
+  <footer class="p-hoja__pie">
+    <div class="p-hoja__total"><span data-hoja-cuenta>0 productos</span><b data-hoja-total>$0</b></div>
+    <button type="button" class="p-enviar" data-enviar>Enviar a barra · Mesa 7</button>
+    <p class="p-hoja__demo">Demostración visual: no envía nada.</p>
+  </footer>
+</section>
+
+<!-- ───────── Confirmación ───────── -->
+<section class="p-ok" data-ok aria-labelledby="p-ok-t" hidden>
+  <div class="p-ok__dentro">
+    <div class="p-ok__fotos" data-ok-fotos aria-hidden="true"></div>
+    <p class="p-ok__etq"><i aria-hidden="true">✓</i><span data-ok-etq>Pedido enviado a barra</span></p>
+    <p class="p-ok__num"><span>Pedido</span>#214</p>
+    <h2 class="p-ok__titulo" id="p-ok-t" data-ok-titulo aria-live="polite">Recibido en barra</h2>
+    <p class="p-ok__res" data-ok-res>Mesa 7 · 3 productos · $12.400</p>
+
+    <ol class="p-pasos" data-pasos>
+      <li><i aria-hidden="true"></i><div><h3>Recibido</h3><p data-ok-p1>La barra ya tiene tu pedido</p></div><time data-ok-hora>15:25</time></li>
+      <li><i aria-hidden="true"></i><div><h3>En preparación</h3><p>Lo estamos preparando</p></div></li>
+      <li><i aria-hidden="true"></i><div><h3>Listo</h3><p data-ok-p3>Va camino a tu mesa</p></div></li>
+    </ol>
+
+    <div class="p-ok__aviso">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5zM16 10h1.5a2.5 2.5 0 0 1 0 5H16M8 3v2.5M12 3v2.5"/></svg>
+      <div><h3 data-ok-aviso>Te lo llevamos a la mesa</h3><p data-ok-aviso2>Mesa 7 · tú sigues conversando</p></div>
+    </div>
+
+    <div class="p-ok__lista">
+      <ul data-ok-lista></ul>
+      <p data-ok-nota hidden></p>
+    </div>
+
+    <button type="button" class="boton boton--crema p-ok__otro" data-otro>Pedir algo más</button>
+    <a class="p-ok__volver" href="./index.html">← Ver la página del café</a>
+    <p class="p-ok__demo">Demostración visual: no envía nada.</p>
+  </div>
+</section>
+
+</body>
+</html>

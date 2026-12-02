@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0e2a20">
+  <title>Café Isidora · Sabores con historia</title>
+  <meta name="description" content="Demo de diseño de HAIWING para Café Isidora, Lota.">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./img/intro-galeria.webp" as="image" type="image/webp">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="module" crossorigin src="./assets/index-C6MLNq9E.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/estilos-CsaTImgI.js">
+  <link rel="stylesheet" crossorigin href="./assets/estilos-BB-8Ufi7.css">
+</head>
+<body>
+
+<!-- ───────────── INTRO: la galería → se abre el cuadro → la bahía de Lota ─────────────
+     data-marco = el interior del marco dentro de intro-galeria.webp, en % (arriba derecha abajo izquierda).
+     Si la pintura nueva trae el cuadro en otro lugar, se cambian solo estos cuatro números. -->
+<section class="intro" id="intro" data-marco="42 16.6 21 17.4" aria-label="Café Isidora">
+  <div class="intro__escena">
+    <img class="intro__galeria" src="./img/intro-galeria.webp" width="1080" height="1920" alt="Una galería de arte: el público, de espaldas, mira un óleo con marco dorado de una dama que toma café frente a la bahía de Lota." fetchpriority="high" decoding="async">
+    <div class="intro__ventana"><img class="intro__lota" src="./img/intro-lota.webp" width="1080" height="1920" alt="La bahía de Lota hacia 1900, de día: el muelle carbonero, la torre del pique y un vapor." decoding="async"></div>
+    <div class="intro__marco" aria-hidden="true"></div>
+
+    <div class="intro__texto">
+      <header class="intro__marca">
+        <p class="intro__casa">Café <em>Isidora</em></p>
+        <p class="intro__frase"><span></span>Sabores con historia<span></span></p>
+      </header>
+      <p class="intro__lema" aria-hidden="true"><small>Lota, hacia 1900</small>Empieza en <em>Lota</em>.</p>
+      <p class="intro__pista"><span>Desliza y entra al cuadro</span><i aria-hidden="true"></i></p>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── MODO DÍA: la hoja de papel ───────────── -->
+<main class="hoja" id="hoja">
+  <div class="hoja__cabecera" aria-hidden="true"><span></span><i></i><span></span></div>
+
+  <!-- Bienvenida -->
+  <section class="bienvenida" id="bienvenida">
+    <p class="etiqueta" data-ver>Café Isidora · Lota Abajo</p>
+    <h1 class="titulo titulo--xl" data-ver>Sabores con historia, <em>sin esperas</em>.</h1>
+    <p class="bajada" data-ver>Un café de aire parisino frente al hospital. Mira la carta, pide desde tu mesa con el QR o pásalo a buscar listo.</p>
+    <p class="estado" data-estado data-ver><i></i><span data-estado-texto>Abierto hoy hasta las 21:00</span></p>
+    <div class="acciones" data-ver>
+      <a class="boton boton--esm" href="#carta">Ver la carta</a>
+      <a class="boton boton--linea" href="#sin-esperas">Pedir sin esperar</a>
+    </div>
+    <figure class="arco" data-ver>
+      <div class="arco__marco"><img src="./img/dama.webp" width="1080" height="1350" alt="Óleo: una dama de la belle époque toma café junto a la ventana, con la bahía de Lota detrás." loading="lazy" decoding="async"></div>
+      <figcaption>«La dama de la bahía» · óleo · Lota, hacia 1900</figcaption>
+    </figure>
+  </section>
+
+  <!-- La carta -->
+  <section class="carta" id="carta">
+    <header class="cabeza">
+      <p class="etiqueta" data-ver>La carta</p>
+      <h2 class="titulo" data-ver>Todo lo rico, <em>a la vista</em>.</h2>
+      <p class="bajada" data-ver>Completa y al día. Sin PDF, sin zoom y sin esperar a que te la traigan.</p>
+    </header>
+
+    <div class="destacados" aria-label="Los favoritos de la casa">
+      <article class="plato" data-ver>
+        <a class="plato__img" href="#c-desayunos"><img src="./img/carta-desayuno-minero.webp" width="960" height="1200" alt="Óleo de una bandeja con pan amasado, huevos en paila, café y jugo." loading="lazy" decoding="async"><span class="plato__sello">El favorito</span></a>
+        <div class="plato__pie"><h3>Desayuno minero</h3><b>$9.900</b></div>
+        <p>Pan amasado tibio, huevos de campo en paila, café de grano y jugo natural.</p>
+      </article>
+      <article class="plato" data-ver>
+        <a class="plato__img" href="#c-brunch"><img src="./img/carta-brunch-para-dos.webp" width="960" height="1200" alt="Óleo de una bandeja de plata con tostadas francesas, sándwiches, croissant, fruta, cafés y jugos." loading="lazy" decoding="async"><span class="plato__sello">Para compartir</span></a>
+        <div class="plato__pie"><h3>Brunch para dos</h3><b>$34.000</b></div>
+        <p>Tostadas francesas, sándwiches, croissants, fruta, dos cafés y dos jugos.</p>
+      </article>
+      <article class="plato" data-ver>
+        <a class="plato__img" href="#c-autor"><img src="./img/carta-cafe-de-autor.webp" width="960" height="1200" alt="Óleo de un café vienés en copa, con crema batida y cacao." loading="lazy" decoding="async"><span class="plato__sello">De autor</span></a>
+        <div class="plato__pie"><h3>Café vienés</h3><b>$5.000</b></div>
+        <p>Espresso doble, crema batida a mano y cacao amargo.</p>
+      </article>
+    </div>
+    <p class="destacados__pista" aria-hidden="true"><i></i><i></i><i></i></p>
+
+    <div class="lista">
+      <nav class="chips" aria-label="Categorías de la carta">
+        <div class="chips__riel">
+          <a class="chip" href="#c-desayunos">Desayunos</a>
+          <a class="chip" href="#c-brunch">Brunch</a>
+          <a class="chip" href="#c-sandwiches">Sándwiches</a>
+          <a class="chip" href="#c-cafes">Cafés</a>
+          <a class="chip" href="#c-autor">De autor</a>
+          <a class="chip" href="#c-pasteleria">Pastelería</a>
+          <a class="chip" href="#c-frios">Fríos y cócteles</a>
+        </div>
+      </nav>
+
+      <section class="cat" id="c-desayunos">
+        <h3 class="cat__titulo" data-ver><span>I</span>Desayunos</h3>
+        <ul>
+          <li><div><h4>Desayuno minero</h4><b>$9.900</b></div><p>Pan amasado, huevos en paila, café de grano y jugo natural.</p></li>
+          <li><div><h4>Desayuno dulce</h4><b>$8.900</b></div><p>Croissant de mantequilla, tostadas francesas, fruta y café.</p></li>
+          <li><div><h4>Tostadas con palta</h4><b>$5.900</b></div><p>Pan de masa madre, palta molida y huevo pochado.</p></li>
+          <li><div><h4>Huevos en paila</h4><b>$4.900</b></div><p>Revueltos o fritos, con pan amasado y mantequilla.</p></li>
+        </ul>
+      </section>
+
+      <section class="cat" id="c-brunch">
+        <h3 class="cat__titulo" data-ver><span>II</span>Brunch</h3>
+        <ul>
+          <li><div><h4>Brunch individual</h4><b>$18.900</b></div><p>Tostada francesa, sándwich a elección, fruta, café y jugo.</p></li>
+          <li><div><h4>Brunch para dos</h4><b>$34.000</b></div><p>La bandeja completa: dulce, salado, dos cafés y dos jugos.</p></li>
+          <li><div><h4>Brunch dulce</h4><b>$16.900</b></div><p>Panqueques, frutos rojos, yogur con granola y café.</p></li>
+        </ul>
+      </section>
+
+      <section class="cat" id="c-sandwiches">
+        <h3 class="cat__titulo" data-ver><span>III</span>Sándwiches</h3>
+        <ul>
+          <li><div><h4>Croque-monsieur</h4><b>$7.900</b></div><p>Jamón, queso gratinado y bechamel en pan de molde.</p></li>
+          <li><div><h4>Ave palta en croissant</h4><b>$7.500</b></div><p>Pollo deshilachado, palta y mayonesa de la casa.</p></li>
+          <li><div><h4>Mechada en pan amasado</h4><b>$8.900</b></div><p>Carne mechada, queso fundido y tomate.</p></li>
+          <li><div><h4>Vegetariano grillado</h4><b>$7.200</b></div><p>Verduras asadas, queso de cabra y pesto.</p></li>
+        </ul>
+      </section>
+
+      <section class="cat" id="c-cafes">
+        <h3 class="cat__titulo" data-ver><span>IV</span>Cafés</h3>
+        <ul class="cat--corta">
+          <li><div><h4>Espresso</h4><b>$2.200</b></div></li>
+          <li><div><h4>Americano</h4><b>$2.600</b></div></li>
+          <li><div><h4>Cortado</h4><b>$2.900</b></div></li>
+          <li><div><h4>Capuchino</h4><b>$3.400</b></div></li>
+          <li><div><h4>Latte</h4><b>$3.600</b></div></li>
+          <li><div><h4>Chocolate caliente</h4><b>$3.900</b></div></li>
+        </ul>
+      </section>
+
+      <section class="cat" id="c-autor">
+        <h3 class="cat__titulo" data-ver><span>V</span>Cafés de autor</h3>
+        <ul>
+          <li><div><h4>Café vienés</h4><b>$5.000</b></div><p>Espresso doble, crema batida y cacao amargo.</p></li>
+          <li><div><h4>Latte de lavanda</h4><b>$5.200</b></div><p>Leche texturizada, miel y lavanda.</p></li>
+          <li><div><h4>Mocha de la casa</h4><b>$5.000</b></div><p>Chocolate belga, espresso y un toque de naranja.</p></li>
+          <li><div><h4>Affogato</h4><b>$4.800</b></div><p>Helado de vainilla ahogado en espresso.</p></li>
+        </ul>
+      </section>
+
+      <section class="cat" id="c-pasteleria">
+        <h3 class="cat__titulo" data-ver><span>VI</span>Pastelería</h3>
+        <ul>
+          <li><div><h4>Macarons</h4><b>$7.900</b></div><p>Caja de seis: frambuesa, pistacho, limón y chocolate.</p></li>
+          <li><div><h4>Éclair</h4><b>$3.900</b></div><p>De chocolate o de café, con crema pastelera.</p></li>
+          <li><div><h4>Croissant de mantequilla</h4><b>$2.900</b></div><p>Horneado cada mañana.</p></li>
+          <li><div><h4>Trozo de torta</h4><b>$4.500</b></div><p>Pregunta por las tortas del día.</p></li>
+          <li><div><h4>Tartaleta de frutas</h4><b>$4.200</b></div><p>Masa sablée, crema y fruta de estación.</p></li>
+        </ul>
+      </section>
+
+      <section class="cat" id="c-frios">
+        <h3 class="cat__titulo" data-ver><span>VII</span>Fríos y cócteles</h3>
+        <ul>
+          <li><div><h4>Limonada menta jengibre</h4><b>$3.900</b></div></li>
+          <li><div><h4>Jugo natural</h4><b>$3.500</b></div></li>
+          <li><div><h4>Café helado</h4><b>$4.500</b></div></li>
+          <li><div><h4>Mocktail de frutos rojos</h4><b>$4.900</b></div></li>
+          <li><div><h4>Cócteles de la casa</h4><b>desde $5.900</b></div></li>
+        </ul>
+      </section>
+    </div>
+  </section>
+
+  <!-- Sin esperas -->
+  <section class="esperas esm" id="sin-esperas">
+    <header class="cabeza">
+      <p class="etiqueta" data-ver>Isidora sin esperas</p>
+      <h2 class="titulo" data-ver>Pide <em>sin esperar</em>.</h2>
+      <p class="bajada" data-ver>Tu pedido va directo a la barra. Nadie se queda con la mano levantada.</p>
+    </header>
+
+    <ol class="pasos">
+      <li data-ver><span>I</span><div><h3>Escanea el QR de tu mesa</h3><p>Se abre la carta, sin descargar nada.</p></div></li>
+      <li data-ver><span>II</span><div><h3>Elige con calma</h3><p>Con fotos, precios y lo que hay hoy.</p></div></li>
+      <li data-ver><span>III</span><div><h3>Llega a la barra</h3><p>Con tu número de mesa. Tú sigues conversando.</p></div></li>
+    </ol>
+
+    <div class="demo" data-ver>
+      <p class="demo__nota">Pruébalo: toca el <b>+</b> y envía</p>
+      <div class="fono" data-fono>
+        <div class="fono__pantalla">
+          <div class="fono__isla" aria-hidden="true"></div>
+          <div class="fono__cabeza">
+            <p>Café <em>Isidora</em></p>
+            <span data-fono-mesa>Mesa 7</span>
+          </div>
+          <div class="fono__modo" role="group" aria-label="Dónde lo quieres">
+            <button type="button" class="es-activo" data-modo="mesa">En la mesa</button>
+            <button type="button" data-modo="llevar">Para llevar</button>
+          </div>
+          <ul class="fono__lista">
+            <li data-precio="3400"><img src="./img/carta-cafe-de-autor.webp" width="960" height="1200" alt="" loading="lazy" decoding="async"><div><h4>Capuchino</h4><p>$3.400</p></div>
+              <div class="mas"><button type="button" data-menos aria-label="Quitar un capuchino">−</button><output>1</output><button type="button" data-mas aria-label="Agregar un capuchino">+</button></div></li>
+            <li data-precio="2900"><img src="./img/mini-croissant.webp" width="400" height="400" alt="" loading="lazy" decoding="async"><div><h4>Croissant</h4><p>$2.900</p></div>
+              <div class="mas"><button type="button" data-menos aria-label="Quitar un croissant">−</button><output>1</output><button type="button" data-mas aria-label="Agregar un croissant">+</button></div></li>
+            <li data-precio="9900"><img src="./img/carta-desayuno-minero.webp" width="960" height="1200" alt="" loading="lazy" decoding="async"><div><h4>Desayuno minero</h4><p>$9.900</p></div>
+              <div class="mas"><button type="button" data-menos aria-label="Quitar un desayuno minero">−</button><output>0</output><button type="button" data-mas aria-label="Agregar un desayuno minero">+</button></div></li>
+          </ul>
+          <div class="fono__total"><span data-fono-cuenta>2 productos</span><b data-fono-total>$6.300</b></div>
+          <button type="button" class="fono__enviar" data-fono-enviar>Enviar a barra · Mesa 7</button>
+          <div class="fono__ok" aria-live="polite" hidden>
+            <i aria-hidden="true">✓</i>
+            <p data-fono-ok>Pedido recibido en barra</p>
+            <small data-fono-ok2>Mesa 7 · te lo llevamos</small>
+          </div>
+        </div>
+      </div>
+      <a class="boton boton--oro" href="pedido.html?mesa=7">Pruébalo en tu celular</a>
+      <p class="demo__pie">Demostración visual: no envía nada.</p>
+    </div>
+
+    <aside class="apurado" data-ver>
+      <p class="etiqueta">Para llevar</p>
+      <h3>¿Vas apurado? Pídelo antes y <em>retíralo listo</em>.</h3>
+      <p>Pensado para los turnos y las visitas del hospital: cruzas la calle y tu café ya te está esperando.</p>
+      <a class="boton boton--oro" href="#sin-esperas" data-llevar>Pedir para llevar</a>
+    </aside>
+  </section>
+
+  <!-- Desayunos -->
+  <section class="bloque" id="desayunos">
+    <figure class="pintura pintura--ancha" data-ver><img src="./img/desayunos.webp" width="1250" height="1000" alt="Óleo de una mesa de mármol junto a la ventana: pan amasado, huevos en paila, café y jugo, con Lota al fondo." loading="lazy" decoding="async"></figure>
+    <header class="cabeza">
+      <p class="etiqueta" data-ver>Desayunos · todo el día</p>
+      <h2 class="titulo" data-ver>La mañana, <em>como en casa</em>.</h2>
+    </header>
+    <div class="fichas">
+      <article class="ficha" data-ver><div><h3>El minero</h3><b>$9.900</b></div><p>Pan amasado tibio, huevos de campo en paila de cobre, café de grano y jugo natural. Contundente, como los de antes.</p></article>
+      <article class="ficha" data-ver><div><h3>El dulce</h3><b>$8.900</b></div><p>Croissant de mantequilla, tostadas francesas, fruta de estación y café. Para empezar despacio.</p></article>
+    </div>
+    <a class="enlace" href="#c-desayunos" data-ver>Ver todos los desayunos</a>
+  </section>
+
+  <!-- Pastelería -->
+  <section class="bloque bloque--tono" id="pasteleria">
+    <header class="cabeza">
+      <p class="etiqueta" data-ver>Pastelería francesa</p>
+      <h2 class="titulo" data-ver>La vitrina que <em>no se resiste</em>.</h2>
+      <p class="bajada" data-ver>Hecha cada mañana, en tandas chicas. Cuando se acaba, se acaba.</p>
+    </header>
+    <figure class="pintura" data-ver><img src="./img/pasteleria.webp" width="1200" height="900" alt="Óleo de una vitrina de bronce y cristal con croissants, macarons, éclairs y tartaletas." loading="lazy" decoding="async"></figure>
+    <ul class="vitrina">
+      <li data-ver><h3>Macarons</h3><p>Caja de seis</p><b>$7.900</b></li>
+      <li data-ver><h3>Éclairs</h3><p>Chocolate o café</p><b>$3.900</b></li>
+      <li data-ver><h3>Croissants</h3><p>De mantequilla</p><b>$2.900</b></li>
+      <li data-ver><h3>Tortas</h3><p>El trozo del día</p><b>$4.500</b></li>
+    </ul>
+  </section>
+
+  <!-- Celebraciones -->
+  <section class="bloque" id="celebraciones">
+    <figure class="pintura" data-ver><img src="./img/celebraciones.webp" width="1200" height="800" alt="Óleo de un salón de té lleno: mesas que brindan con tazas, un violinista y la bahía en los ventanales." loading="lazy" decoding="async"></figure>
+    <header class="cabeza">
+      <p class="etiqueta" data-ver>Celebraciones y grupos</p>
+      <h2 class="titulo" data-ver>Tu celebración, <em>en Isidora</em>.</h2>
+      <p class="bajada" data-ver>Reserva tu mesa larga sin perderte en los mensajes: nos dices la fecha y cuántos son, y te respondemos con una propuesta.</p>
+    </header>
+    <ul class="ocasiones">
+      <li data-ver><span>I</span><div><h3>Licenciaturas</h3><p>De 15 a 40 personas · salón reservado</p></div></li>
+      <li data-ver><span>II</span><div><h3>Cumpleaños</h3><p>De 8 a 20 personas · torta a pedido</p></div></li>
+      <li data-ver><span>III</span><div><h3>Desayunos de equipo</h3><p>De 6 a 25 personas · brunch para grupos</p></div></li>
+    </ul>
+    <a class="boton boton--esm boton--ancho" href="https://instagram.com/" target="_blank" rel="noopener" data-ver>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>
+      Cotiza por Instagram</a>
+  </section>
+
+  <!-- Reseñas (de ejemplo) -->
+  <section class="bloque resenas" id="resenas">
+    <svg class="solo-lector" aria-hidden="true" focusable="false"><symbol id="g-google" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.540 0 6.710 1.220 9.210 3.600l6.850-6.850C35.900 2.380 30.470 0 24 0 14.620 0 6.510 5.380 2.560 13.220l7.980 6.190C12.430 13.720 17.740 9.500 24 9.500z"/><path fill="#4285F4" d="M46.980 24.550c0-1.570-.150-3.090-.380-4.550H24v9.020h12.940c-.580 2.960-2.260 5.480-4.780 7.180l7.730 6c4.510-4.180 7.090-10.360 7.090-17.650z"/><path fill="#FBBC05" d="M10.530 28.590c-.480-1.450-.760-2.990-.760-4.590s.270-3.140.760-4.590l-7.980-6.190C.920 16.460 0 20.120 0 24c0 3.880.920 7.540 2.560 10.780l7.970-6.190z"/><path fill="#34A853" d="M24 48c6.480 0 11.930-2.130 15.890-5.810l-7.730-6c-2.150 1.450-4.920 2.300-8.160 2.300-6.260 0-11.570-4.220-13.470-9.910l-7.980 6.190C6.510 42.620 14.620 48 24 48z"/></symbol></svg>
+    <header class="cabeza">
+      <p class="etiqueta" data-ver>Reseñas en Google</p>
+      <h2 class="titulo" data-ver>Lo que dicen <em>en la mesa</em>.</h2>
+      <p class="resenas__nota" data-ver><svg class="g" viewBox="0 0 48 48" aria-hidden="true"><use href="#g-google"/></svg><b>4,4</b><span class="resenas__estrellas" aria-hidden="true">★</span><span>· reseñas de Google (ejemplo)</span></p>
+    </header>
+    <div class="mural">
+      <ul class="mural__col">
+        <li class="resena" style="--giro: -1.4deg" data-ver>
+          <div class="resena__cima"><span class="resena__estrellas" role="img" aria-label="5 de 5 estrellas">★★★★★</span><svg class="g" viewBox="0 0 48 48" aria-hidden="true"><use href="#g-google"/></svg></div>
+          <blockquote>«El desayuno minero es contundente y llega calentito. Volvimos el domingo con mi mamá.»</blockquote>
+          <p class="resena__quien"><b>Camila R.</b><span>hace 2 semanas</span></p>
+        </li>
+        <li class="resena" style="--giro: 1.1deg" data-ver>
+          <div class="resena__cima"><span class="resena__estrellas" role="img" aria-label="4 de 5 estrellas">★★★★<i>★</i></span><svg class="g" viewBox="0 0 48 48" aria-hidden="true"><use href="#g-google"/></svg></div>
+          <blockquote>«Rico el capuchino, bien cargado y con la espuma firme. De lo mejor que he tomado en Lota.»</blockquote>
+          <p class="resena__quien"><b>Matías P.</b><span>hace 3 semanas</span></p>
+        </li>
+        <li class="resena resena--esm" style="--giro: -1.2deg" data-ver>
+          <div class="resena__cima"><span class="resena__estrellas" role="img" aria-label="5 de 5 estrellas">★★★★★</span><svg class="g" viewBox="0 0 48 48" aria-hidden="true"><use href="#g-google"/></svg></div>
+          <blockquote>«Celebramos la licenciatura de mi hija, éramos veinte. Todo ordenado y la torta, preciosa.»</blockquote>
+          <p class="resena__quien"><b>Rodrigo A.</b><span>hace 2 meses</span></p>
+        </li>
+      </ul>
+      <ul class="mural__col">
+        <li class="resena resena--esm" style="--giro: 1.5deg" data-ver>
+          <div class="resena__cima"><span class="resena__estrellas" role="img" aria-label="5 de 5 estrellas">★★★★★</span><svg class="g" viewBox="0 0 48 48" aria-hidden="true"><use href="#g-google"/></svg></div>
+          <blockquote>«Pedimos por el QR de la mesa y llegó al tiro. Nadie tuvo que andar buscando al garzón.»</blockquote>
+          <p class="resena__quien"><b>Fernanda S.</b><span>hace 5 días</span></p>
+        </li>
+        <li class="resena" style="--giro: -1.0deg" data-ver>
+          <div class="resena__cima"><span class="resena__estrellas" role="img" aria-label="5 de 5 estrellas">★★★★★</span><svg class="g" viewBox="0 0 48 48" aria-hidden="true"><use href="#g-google"/></svg></div>
+          <blockquote>«Los éclairs de café, una maravilla. Ni muy dulces, justo como me gustan.»</blockquote>
+          <p class="resena__quien"><b>Javiera M.</b><span>hace 1 mes</span></p>
+        </li>
+        <li class="resena" style="--giro: 1.3deg" data-ver>
+          <div class="resena__cima"><span class="resena__estrellas" role="img" aria-label="4 de 5 estrellas">★★★★<i>★</i></span><svg class="g" viewBox="0 0 48 48" aria-hidden="true"><use href="#g-google"/></svg></div>
+          <blockquote>«Pasé antes del turno en el hospital, pedí para llevar y en diez minutos estaba listo.»</blockquote>
+          <p class="resena__quien"><b>Valentina C.</b><span>hace 1 semana</span></p>
+        </li>
+      </ul>
+    </div>
+    <p class="resenas__aviso" data-ver>Reseñas de ejemplo para la demo.</p>
+  </section>
+
+  <!-- Visítanos -->
+  <section class="bloque visita" id="visitanos">
+    <header class="cabeza">
+      <p class="etiqueta" data-ver>Visítanos</p>
+      <h2 class="titulo" data-ver>Frente al hospital, <em>en Lota Abajo</em>.</h2>
+    </header>
+    <figure class="pintura" data-ver><img src="./img/visitanos.webp" width="1200" height="800" alt="Óleo de la bahía de Lota de día, con el muelle y el pique." loading="lazy" decoding="async"></figure>
+
+    <div class="horario esm" data-ver>
+      <p class="estado estado--oro" data-estado><i></i><span data-estado-texto>Abierto hoy hasta las 21:00</span></p>
+      <table>
+        <caption class="solo-lector">Horario de atención</caption>
+        <tbody>
+          <tr data-dia="1"><th scope="row">Lunes</th><td>8:00 – 21:00</td></tr>
+          <tr data-dia="2"><th scope="row">Martes</th><td>8:00 – 21:00</td></tr>
+          <tr data-dia="3"><th scope="row">Miércoles</th><td>8:00 – 21:00</td></tr>
+          <tr data-dia="4"><th scope="row">Jueves</th><td>8:00 – 21:00</td></tr>
+          <tr data-dia="5"><th scope="row">Viernes</th><td>8:00 – 21:00</td></tr>
+          <tr data-dia="6"><th scope="row">Sábado</th><td>10:30 – 21:00</td></tr>
+          <tr data-dia="0"><th scope="row">Domingo</th><td>12:00 – 21:00</td></tr>
+        </tbody>
+      </table>
+      <p class="horario__lugar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.400-6.500 11-6.500 11z"/><circle cx="12" cy="10" r="2.400"/></svg>Frente al hospital · Lota Abajo</p>
+      <div class="horario__botones">
+        <a class="boton boton--oro" href="https://www.google.com/maps/search/?api=1&query=Hospital+de+Lota%2C+Lota%2C+Chile" target="_blank" rel="noopener">Cómo llegar</a>
+        <a class="boton boton--crema" href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      <p class="horario__google"><b>4,4 <span aria-hidden="true">★</span></b> en Google (ejemplo)</p>
+    </div>
+    <figure class="mapa" data-ver>
+      <iframe src="https://maps.google.com/maps?q=Hospital+de+Lota,+Lota,+Chile&amp;z=16&amp;hl=es&amp;output=embed" title="Mapa: Café Isidora, frente al Hospital de Lota" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <figcaption>Frente al Hospital de Lota · Lota Abajo</figcaption>
+    </figure>
+  </section>
+
+  <footer class="pie">
+    <p class="pie__casa">Café <em>Isidora</em></p>
+    <p class="pie__frase">Sabores con historia</p>
+    <p class="pie__lugar">Frente al hospital · Lota Abajo</p>
+    <p class="pie__nota">Demo de diseño de HAIWING para Café Isidora. Textos, precios e imágenes ilustrativos.</p>
+  </footer>
+</main>
+
+<!-- Barra inferior fija -->
+<nav class="barra" aria-label="Accesos rápidos">
+  <a href="#carta">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.500h9.500L19 7v13.500H6z"/><path d="M9 9.500h6M9 13h6M9 16.500h4"/></svg>
+    <span>Carta</span></a>
+  <a class="barra__pedir" href="pedido.html?mesa=7">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z"/><path d="M14 14h2.500v2.500H14zM17.500 17.500H20V20h-2.500zM14 19h1M19 14h1"/></svg>
+    <span>Pedir</span></a>
+  <a href="https://www.google.com/maps/search/?api=1&query=Hospital+de+Lota%2C+Lota%2C+Chile" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.500-5.600-6.500-11a6.500 6.500 0 0 1 13 0c0 5.400-6.500 11-6.500 11z"/><circle cx="12" cy="10" r="2.400"/></svg>
+    <span>Cómo llegar</span></a>
+</nav>
+
+</body>
+</html>
